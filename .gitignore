@@ -12,3 +12,8 @@ test-results
 *.log
 .DS_Store
 .claude/settings.local.json
+
+# Secrets and local-only
+.env
+.idea/
+Thumbs.db
